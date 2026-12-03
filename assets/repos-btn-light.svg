@@ -1,6 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="216" height="36" viewBox="0 0 216 36" role="img" aria-label="Browse all repositories">
-  <rect x="0.5" y="0.5" width="215" height="35" rx="8" fill="#FFFFFF" stroke="#DFDAD0"/>
-  <circle cx="20" cy="18" r="3.5" fill="#1F6E48"/>
-  <text x="33" y="22" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#181C20">Explore All Repositories</text>
-  <path d="M196 14 L201 18 L196 22" fill="none" stroke="#58626D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="34" viewBox="0 0 208 34" role="img" aria-label="See all repositories">
+  <rect x="0.5" y="0.5" width="207" height="33" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="104" y="21" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1f2328">See all repositories →</text>
 </svg>

@@ -1,4 +1,4 @@
-name: Update Profile SVGs
+name: Update Contribution City
 
 on:
   schedule:
@@ -8,8 +8,8 @@ on:
     branches:
       - main
     paths:
-      - "scripts/generate_profile_svgs.py"
-      - ".github/workflows/update-profile.yml"
+      - "scripts/generate_city.py"
+      - ".github/workflows/update-city.yml"
 
 permissions:
   contents: write
@@ -26,11 +26,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate dark and light SVGs
+      - name: Generate Contribution City SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
-        run: python scripts/generate_profile_svgs.py
+        run: python scripts/generate_city.py
 
       - name: Commit updated SVGs if changed
         run: |
@@ -38,6 +38,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh profile telemetry SVGs"
+            git commit -m "chore: refresh contribution city"
             git push
           fi
