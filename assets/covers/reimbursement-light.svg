@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-label="AI Reimbursement">
+  <defs>
+    <pattern id="cgrid-reimbursement-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#ECE8E0"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="279" rx="12" fill="#FAF8F4" stroke="#DFDAD0"/>
+  <rect x="1" y="1" width="638" height="278" rx="11.5" fill="url(#cgrid-reimbursement-light)"/>
+
+  <!-- Left typography column -->
+  <text x="28" y="54" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#1F6E48">SAFETY-FIRST AGENT // FINOPS</text>
+  <text x="28" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.6" fill="#181C20">AI Reimbursement</text>
+  <text x="28" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#58626D">Isolated OCR + Python Safety Gate</text>
+
+  <!-- Pill -->
+  <rect x="28" y="198" width="144" height="26" rx="6" fill="#FFFFFF" stroke="#DFDAD0"/>
+  <circle cx="42" cy="211" r="3.5" fill="#A9631C"/>
+  <text x="53" y="215" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#181C20">FASTAPI · REACT</text>
+
+  <!-- Right architectural diagram -->
+  
+        <!-- 3-stage deterministic gate diagram -->
+        <rect x="330" y="54" width="278" height="172" rx="8" fill="#FFFFFF" stroke="#ECE7DF"/>
+        <rect x="352" y="80" width="234" height="30" rx="5" fill="#F3EFE8" stroke="#DFDAD0"/>
+        <text x="366" y="99" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="10" fill="#181C20">01  CANDIDATE OCR ISOLATION</text>
+        <rect x="352" y="124" width="234" height="30" rx="5" fill="#F3EFE8" stroke="#DFDAD0"/>
+        <text x="366" y="143" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="10" fill="#181C20">02  STRUCTURED AI EXTRACTION</text>
+        <rect x="352" y="168" width="234" height="32" rx="5" fill="#E3F1EA" stroke="#1F6E48"/>
+        <text x="366" y="188" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#1F6E48">03  PYTHON SAFETY GATE [PASS]</text>
+        
+</svg>
