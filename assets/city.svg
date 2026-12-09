@@ -11,11 +11,11 @@
   <!-- Header -->
   <circle cx="34" cy="30" r="4" fill="#C84B31"/>
   <text x="46" y="34" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#1A1B1D">CONTRIBUTION CITY</text>
-  <text x="34" y="54" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#66686D">@Anish1441  |  2025-12-14 -&gt; 2026-12-08</text>
+  <text x="34" y="54" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#66686D">@Anish1441  |  2025-12-14 -&gt; 2026-12-09</text>
 
   <!-- Right metrics -->
   <text x="728" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#66686D">CONTRIBUTIONS</text>
-  <text x="728" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#C84B31">193</text>
+  <text x="728" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#C84B31">196</text>
 
   <text x="826" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#66686D">PEAK / STREAK</text>
   <text x="826" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#1A1B1D">18 / 7d</text>
@@ -162,4 +162,7 @@
   <polygon points="638.2,374.5 645.0,377.6 645.0,360.6 638.2,357.5" fill="#B7B2A7"/>
   <polygon points="645.0,377.6 651.8,374.5 651.8,357.5 645.0,360.6" fill="#A09B90"/>
   <polygon points="645.0,354.5 651.8,357.5 645.0,360.6 638.2,357.5" fill="#D1CDC3"/>
+  <polygon points="688.2,361.0 695.0,364.1 695.0,335.0 688.2,332.0" fill="#B7B2A7"/>
+  <polygon points="695.0,364.1 701.8,361.0 701.8,332.0 695.0,335.0" fill="#A09B90"/>
+  <polygon points="695.0,328.9 701.8,332.0 695.0,335.0 688.2,332.0" fill="#D1CDC3"/>
 </svg>
